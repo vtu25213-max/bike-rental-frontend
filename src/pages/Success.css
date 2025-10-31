@@ -1,0 +1,81 @@
+.success-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  background-color: #f4f7fa; /* Light background */
+}
+
+.success-box {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.success-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: #28a745; /* Green checkmark color */
+}
+
+.success-box h2 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.success-box p {
+  margin-bottom: 2rem;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.success-buttons {
+  display: flex;
+  flex-direction: column; /* Stack buttons on smaller screens */
+  gap: 10px;
+}
+
+/* Base button styles */
+.success-buttons a {
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  flex-grow: 1;
+}
+
+/* Primary Button (e.g., Go to Login) */
+.success-buttons .btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+}
+
+.success-buttons .btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+/* Secondary Button (e.g., Book Another Ride) */
+.success-buttons .btn-secondary {
+  background-color: transparent;
+  color: #007bff;
+  border: 1px solid #007bff;
+}
+
+.success-buttons .btn-secondary:hover {
+  background-color: #e6f2ff;
+}
+
+/* For larger screens, display buttons side-by-side */
+@media (min-width: 500px) {
+    .success-buttons {
+        flex-direction: row;
+        justify-content: center;
+    }
+}

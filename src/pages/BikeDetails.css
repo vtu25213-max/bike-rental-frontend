@@ -1,0 +1,127 @@
+.bike-details-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e3f2fd, #fff);
+  padding: 40px 20px;
+}
+
+/* Title */
+.bike-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #0d47a1;
+  margin-bottom: 50px;
+  text-align: center;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.15);
+  animation: fadeInDown 0.8s ease;
+}
+
+/* Card */
+.bike-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  max-width: 900px;
+  width: 90%;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: fadeInUp 0.8s ease;
+}
+
+.bike-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 30px rgba(33, 150, 243, 0.3);
+}
+
+/* Image */
+.bike-image {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  animation: zoomIn 1s ease;
+}
+
+/* Info text */
+.bike-info h2 {
+  font-size: 2rem;
+  color: #0d47a1;
+  margin-bottom: 10px;
+}
+
+.bike-info p {
+  color: #444;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.bike-info ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.bike-info ul li {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+/* Book Now button */
+.book-btn {
+  background: linear-gradient(135deg, #2196f3, #0d47a1);
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  font-size: 17px;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(13, 71, 161, 0.4);
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background: linear-gradient(135deg, #0d47a1, #2196f3);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13, 71, 161, 0.6);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

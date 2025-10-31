@@ -1,0 +1,90 @@
+/* Page container */
+.bike-details-container {
+  padding: 50px 20px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Page title */
+.bike-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 40px;
+}
+
+/* Card layout */
+.bike-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Image section */
+.bike-image-container {
+  flex: 1;
+  text-align: center;
+}
+
+.bike-image {
+  width: 350px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Info section */
+.bike-info {
+  flex: 1;
+  text-align: left;
+  max-width: 400px;
+}
+
+.bike-info h2 {
+  font-size: 1.8rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.bike-info p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.bike-info ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.bike-info ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Button */
+.book-btn {
+  background-color: #ff2e2e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #e02020;
+}

@@ -1,0 +1,47 @@
+.booking-container {
+  width: 400px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.booking-container h2 {
+  text-align: center;
+  color: #d63333;
+  margin-bottom: 20px;
+}
+
+.booking-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-container label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.booking-container input,
+.booking-container select {
+  margin-top: 5px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.booking-container button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #ff4747;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.booking-container button:hover {
+  background-color: #ff2222;
+}
